@@ -2,4 +2,4 @@
 
 A simple Java-based task management application.
 
-Dashboard is created by Developer B
+Dashboard was created by Developers A and B.
